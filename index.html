@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tu Galeria De Arte ♥</title>
+
+    <!-- IMPORTANTE PARA ANDROID -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="WhatsApp Image 2025-12-14 at 14.09.59.jpeg"
+      type="image/jpeg"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>Allcomposition Art Dani & Juli ♥</h1>
+      <p>Galería de Arte Digital · Vincent van Gogh</p>
+    </header>
+
+    <section class="artist">
+      <img
+        src="WhatsApp Image 2025-12-14 at 14.07.43.jpeg"
+        alt="Vincent van Gogh"
+      />
+      <div>
+        <h2>Vincent van Gogh</h2>
+        <p>
+          Artista postimpresionista cuya obra transmite emoción, movimiento y
+          profundidad psicológica. Su arte es hoy uno de los pilares de la
+          historia visual moderna.
+        </p>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <h2>Obras destacadas</h2>
+
+      <div class="grid">
+        <div class="card" onclick="openModal('noche')">
+          <img src="WhatsApp Image 2025-12-14 at 14.09.14.jpeg" />
+          <h3>La noche estrellada</h3>
+          <button onclick="like(event)">⚡ <span>0</span></button>
+        </div>
+
+        <div class="card" onclick="openModal('girasoles')">
+          <img src="WhatsApp Image 2025-12-14 at 14.10.10.jpeg" />
+          <h3>Los girasoles</h3>
+          <button onclick="like(event)">⚡ <span>0</span></button>
+        </div>
+
+        <div class="card" onclick="openModal('dormitorio')">
+          <img src="WhatsApp Image 2025-12-14 at 14.15.53.jpeg" />
+          <h3>El dormitorio en Arlés</h3>
+          <button onclick="like(event)">⚡ <span>0</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div id="modal" onclick="closeModal()">
+      <div class="modal-content" onclick="event.stopPropagation()">
+        <img id="modal-img" />
+        <h3 id="modal-title"></h3>
+        <p id="modal-text"></p>
+        <button onclick="closeModal()">Cerrar</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Esta Galeria de arte esta unica y exclusivamente para la Señorita
+        Daniela de parte del Sr.Bolsita
+      </p>
+      <p>♥♥♥♥♥ Te quieroooooooooooo ♥♥♥♥♥</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
